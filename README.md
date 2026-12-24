@@ -233,6 +233,96 @@ These are design goals, not confirmed specifications.
 - Battery runtime
 - Thermal and electrical safety
 
+
+## Tools & Equipment
+
+This section documents the tools, equipment, and software used
+throughout the project.
+
+The workshop will evolve alongside my knowledge, practical skills,
+and the requirements of individual experiments.
+
+### Mechanical Tools
+
+- Precision screwdriver sets
+- Plastic opening tools and spudgers
+- Precision tweezers
+- Digital caliper
+- Side cutters
+- Wire strippers
+- Precision files
+- Rotary tools
+
+### Electronics & Diagnostics
+
+- Digital multimeter
+- Logic analyzer
+- Oscilloscope
+- USB power meter
+- USB-to-UART adapters
+- PCBite probe holders and PCB holders
+- Pogo-pin adapters
+- Miniature test hooks
+- FPC/FFC breakout boards
+- Breadboards and jumper wires
+- Laboratory bench power supply
+
+### Soldering & Rework
+
+- Temperature-controlled soldering station
+- Hot air rework station
+- Solder wire and flux
+- Desoldering braid
+- PCB holders
+- Magnification and inspection tools
+- Fume extraction
+- ESD protection
+
+### Prototyping Platforms
+
+- Raspberry Pi Compute Module 5
+- Raspberry Pi 5
+- Raspberry Pi Zero 2 W
+- RP2040-based microcontrollers
+- RP2350-based microcontrollers
+- USB HID development boards
+
+### Manufacturing
+
+- FDM 3D printer
+- Engineering-grade filaments
+- Threaded heat-set inserts
+- Custom fasteners and mounting hardware
+- External PCB manufacturing services
+
+### Software
+
+| Tool | Purpose |
+| --- | --- |
+| FreeCAD | Mechanical design |
+| KiCad | PCB design and schematics |
+| PrusaSlicer / OrcaSlicer | 3D printing preparation |
+| PulseView / sigrok | Signal analysis |
+| QMK | Keyboard firmware |
+| PlatformIO | Embedded development |
+| Python | Automation and hardware testing |
+| Git | Version control |
+| Mermaid | Technical diagrams |
+| Linux | Development and target environment |
+
+### Equipment Inventory
+
+A detailed equipment inventory will be maintained as the project
+progresses, including manufacturers, model numbers, specifications,
+and practical experiences.
+
+Tools listed in this section represent both existing equipment
+and potential future acquisitions.
+
+The goal is not to build the perfect electronics laboratory
+before starting, but to grow the workshop organically as new
+challenges arise.
+
 ## Repository Structure
 
 The following structure is planned and will evolve alongside
