@@ -463,6 +463,55 @@ This project is not primarily concerned with:
 
 The goal is to create genuinely usable computing devices.
 
+
+## Open Source & Acknowledgements
+
+This project does not start from scratch.
+
+Wherever possible, it builds upon existing open-source software,
+firmware, hardware designs, technical documentation, and research
+published by the wider community.
+
+Rather than reinventing the wheel, the goal is to learn from,
+adapt, extend, and contribute back to existing work.
+
+### Attribution & Licensing
+
+Third-party resources used throughout this project will be
+documented and attributed to their respective authors,
+contributors, and maintainers.
+
+Where applicable, documentation will include:
+
+- Original project name
+- Authors, contributors, and maintainers
+- Links to the original repositories and resources
+- Applicable licenses
+- Description of how the resources are used
+- Modifications and extensions made within this project
+
+All third-party resources remain subject to their respective
+licenses. Attribution and licensing requirements will be respected.
+
+### Giving Back
+
+Whenever practical, improvements, bug fixes, technical findings,
+and reusable components should be contributed back to their
+respective upstream projects.
+
+Knowledge gained through experimentation should not remain
+isolated within this repository.
+
+### Credits
+
+A dedicated [CREDITS.md](CREDITS.md) file will maintain a growing
+list of projects, authors, contributors, and resources that have
+inspired, supported, or directly contributed to this project.
+
+Open source is not just about access to technology.
+It is about sharing knowledge, acknowledging the people behind it,
+and enabling others to build upon what we have learned.
+
 ## Contributing
 
 Contributions, suggestions, technical insights, and constructive
