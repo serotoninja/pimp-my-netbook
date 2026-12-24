@@ -40,6 +40,16 @@ requirements, their physical design can remain valuable.
 Why discard an entire device when only its computing platform
 has become obsolete?
 
+Beyond the technical objectives, this project is also a personal
+learning journey:
+
+- Expanding my knowledge of hardware and electronics.
+- Learning how to solder and developing practical electronics skills.
+- Exploring unfamiliar technologies through hands-on experimentation.
+- Enjoying the creative process of building something new.
+
+And, perhaps most importantly, because it's a hell of a lot of fun.
+
 ## Objectives
 
 - Repurpose existing netbook and laptop enclosures.
